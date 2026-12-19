@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostbuilds",
+  "version": "${version}",
+  "name": "Ghost Builds",
+  "description": "Client-side schematic ghosts rendered as if the build were really there.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.ghostbuilds.GhostBuildsClient"] },
+  "mixins": [ { "config": "ghostbuilds.mixins.json", "environment": "client" } ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

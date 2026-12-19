@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.ghostbuilds.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BlockRenderManagerMixin", "CameraAccessor", "WorldRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
